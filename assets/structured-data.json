@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ellilivros.com.br/#organization",
+      "name": "Elli Livros",
+      "url": "https://ellilivros.com.br/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ellilivros.com.br/assets/favicon.svg"
+      },
+      "sameAs": [
+        "https://www.instagram.com/elli.livros/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+55-13-9200-33921",
+        "availableLanguage": ["Portuguese", "Russian"]
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Brazil"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ellilivros.com.br/#website",
+      "url": "https://ellilivros.com.br/",
+      "name": "Elli Livros",
+      "publisher": {
+        "@id": "https://ellilivros.com.br/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://ellilivros.com.br/#livro-personalizado",
+      "name": "Livro infantil personalizado com velcro",
+      "category": "Livros infantis personalizados",
+      "description": "Livro físico personalizado com bonequinha inspirada na criança, roupinhas, acessórios e cenários com velcro. Produzido sob encomenda pela Elli Livros em Santos, SP.",
+      "image": [
+        "https://ellilivros.com.br/assets/media/hero-doll.webp",
+        "https://ellilivros.com.br/assets/media/hero-cover.webp",
+        "https://ellilivros.com.br/assets/media/hero-pieces.webp"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "Elli Livros"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Livro personalizado A5",
+          "price": "165.00",
+          "priceCurrency": "BRL",
+          "url": "https://ellilivros.com.br/#formatos",
+          "itemCondition": "https://schema.org/NewCondition",
+          "availability": "https://schema.org/OnlineOnly"
+        },
+        {
+          "@type": "Offer",
+          "name": "Livro personalizado A4",
+          "price": "230.00",
+          "priceCurrency": "BRL",
+          "url": "https://ellilivros.com.br/#formatos",
+          "itemCondition": "https://schema.org/NewCondition",
+          "availability": "https://schema.org/OnlineOnly"
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://ellilivros.com.br/#video-roupinhas",
+      "name": "Roupinhas e acessórios do livro personalizado Elli Livros",
+      "description": "Demonstração real da bonequinha, das opções de roupinhas e dos acessórios de um livro personalizado com velcro.",
+      "thumbnailUrl": [
+        "https://ellilivros.com.br/assets/media/poster-dressing.webp"
+      ],
+      "uploadDate": "2026-12-18T00:00:00-03:00",
+      "duration": "PT10S",
+      "contentUrl": "https://ellilivros.com.br/assets/media/dressing-demo.mp4",
+      "creator": {
+        "@id": "https://ellilivros.com.br/#organization"
+      },
+      "isFamilyFriendly": true
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://ellilivros.com.br/#video-paginas",
+      "name": "Por dentro de um livro personalizado Elli Livros",
+      "description": "Passeio pelas páginas, cenários e peças removíveis de uma criação personalizada Elli Livros.",
+      "thumbnailUrl": [
+        "https://ellilivros.com.br/assets/media/poster-tour.webp"
+      ],
+      "uploadDate": "2026-12-18T00:00:00-03:00",
+      "duration": "PT16S",
+      "contentUrl": "https://ellilivros.com.br/assets/media/book-tour.mp4",
+      "creator": {
+        "@id": "https://ellilivros.com.br/#organization"
+      },
+      "isFamilyFriendly": true
+    }
+  ]
+}
