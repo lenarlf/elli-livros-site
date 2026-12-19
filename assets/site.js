@@ -127,7 +127,7 @@ const infoContent = {
   purchase: {
     title: 'Informações de compra',
     description: 'Condições gerais confirmadas antes de cada encomenda.',
-    copy: '<p>Cada livro é personalizado e produzido sob encomenda. Modelo, formato, composição, personalização da capa e personagem são alinhados antes da produção.</p><p>A produção costuma levar de 7 a 10 dias. A entrega tem estimativa separada de 2 a 3 semanas, conforme CEP e serviço de envio. Datas especiais precisam ser informadas antes da confirmação.</p><p>O pagamento é realizado por Pix no atendimento, em condições combinadas antes da finalização. Este site não processa pagamentos.</p><p>O produto contém peças pequenas e removíveis. Consulte as orientações de faixa etária e uso antes da compra. Para cancelamento, devolução ou atendimento pós-venda, fale com a Elli Livros para consultar as condições aplicáveis à encomenda.</p>',
+    copy: '<p>Cada livro é personalizado e produzido sob encomenda. Modelo, formato, composição, personalização da capa e personagem são alinhados antes da produção.</p><p>A produção costuma levar de 2 a 4 dias úteis. A entrega tem estimativa separada de 3 a 7 dias úteis, conforme CEP e serviço de envio. Datas especiais precisam ser informadas antes da confirmação.</p><p>O pagamento é realizado por Pix no atendimento, em condições combinadas antes da finalização. Este site não processa pagamentos.</p><p>O produto contém peças pequenas e removíveis. Consulte as orientações de faixa etária e uso antes da compra. Para cancelamento, devolução ou atendimento pós-venda, fale com a Elli Livros para consultar as condições aplicáveis à encomenda.</p>',
   },
 }
 const infoContentRu = {
@@ -139,7 +139,7 @@ const infoContentRu = {
   purchase: {
     title: 'Условия покупки',
     description: 'Общие условия подтверждаются перед каждым заказом.',
-    copy: '<p>Каждая книга персонализируется и изготавливается на заказ. Модель, формат, комплектация, оформление обложки и персонаж согласуются до производства.</p><p>Изготовление обычно занимает 7–10 дней. Доставка оценивается отдельно в 2–3 недели в зависимости от индекса и службы отправки. Если книга нужна к особой дате, сообщите об этом до подтверждения заказа.</p><p>Оплата проходит через Pix при общении, на условиях, согласованных до оформления. Сайт не принимает платежи.</p><p>Изделие содержит мелкие съёмные детали. Перед покупкой ознакомьтесь с возрастными рекомендациями и правилами использования. По вопросам отмены, возврата и послепродажного обслуживания свяжитесь с Elli Livros, чтобы уточнить условия для вашего заказа.</p>',
+    copy: '<p>Каждая книга персонализируется и изготавливается на заказ. Модель, формат, комплектация, оформление обложки и персонаж согласуются до производства.</p><p>Изготовление обычно занимает 2–4 рабочих дня. Доставка оценивается отдельно в 3–7 рабочих дней в зависимости от индекса и службы отправки. Если книга нужна к особой дате, сообщите об этом до подтверждения заказа.</p><p>Оплата проходит через Pix при общении, на условиях, согласованных до оформления. Сайт не принимает платежи.</p><p>Изделие содержит мелкие съёмные детали. Перед покупкой ознакомьтесь с возрастными рекомендациями и правилами использования. По вопросам отмены, возврата и послепродажного обслуживания свяжитесь с Elli Livros, чтобы уточнить условия для вашего заказа.</p>',
   },
 }
 let activeInfo = null
